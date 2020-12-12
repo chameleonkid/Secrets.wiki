@@ -26,8 +26,8 @@
 * resetInventory() set ItemType to null
 
 7. Give InventoryPanel new Slot (in Unity)
-* EmtpyItemSprite
-* ItemSlot
+* ItemSprite -> Select the prefered SlotSprite
+* ItemSlot -> Drag the new created slot into it
 
 8. Override InventoryCanvas to all scenes
 

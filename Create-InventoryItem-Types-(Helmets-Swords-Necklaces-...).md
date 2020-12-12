@@ -3,9 +3,9 @@
 1. New Script for Scripable Object (like InventoryArmor)
 
 2. In PlayerInventory.cs
-1. 1. create public InventroryXXX currentXXX field
-1. 1. add new case to public void equip
-1. 1. add itemType to calcDefense()/calcCritChance()/CalcSpellDmg()
+* create public InventroryXXX currentXXX field
+* add new case to public void equip
+* add itemType to calcDefense()/calcCritChance()/CalcSpellDmg()
 
 3. Create new Scriptable Object InventoryXXX
 

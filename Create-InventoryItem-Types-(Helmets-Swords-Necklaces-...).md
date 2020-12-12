@@ -2,16 +2,16 @@
 
 1. New Script for Scripable Object (like InventoryArmor)
 
-2. Create new Scriptable Object InventoryXXX
-
-3. New InventorySlot (duplicate one in InventoryCanvas->InventoryPanel)
-        bring to right position
-        set new InventoryImage
-
-4. In PlayerInventory.cs
+2. In PlayerInventory.cs
         create public InventroryXXX currentXXX field
 	add new case to public void equip
 	add itemType to calcDefense()/calcCritChance()/CalcSpellDmg()
+
+3. Create new Scriptable Object InventoryXXX
+
+4. New InventorySlot (duplicate one in InventoryCanvas->InventoryPanel)
+        bring to right position
+        set new InventoryImage
 
 5. In InventoryManager.cs
 	new InventorySlot xxxSlot

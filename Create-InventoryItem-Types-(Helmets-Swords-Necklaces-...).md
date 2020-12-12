@@ -31,6 +31,9 @@
 
 8. Override InventoryCanvas to all scenes
 
+9. Add to InventoryDisplayManagers
+* Incase of SpellDMG to SpellDamageValueTextManager.cs
+
 
 
 Optional:

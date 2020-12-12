@@ -10,8 +10,8 @@
 3. Create new Scriptable Object InventoryXXX
 
 4. New InventorySlot (duplicate one in InventoryCanvas->InventoryPanel)
-4. 1.bring to right position
-4. 2.set new InventoryImage
+* bring to right position
+* set new InventoryImage
 
 5. In InventoryManager.cs
 5. 1.new InventorySlot xxxSlot

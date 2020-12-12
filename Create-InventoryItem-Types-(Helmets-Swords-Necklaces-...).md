@@ -14,18 +14,18 @@
 * set new InventoryImage
 
 5. In InventoryManager.cs
-5. 1.new InventorySlot xxxSlot
-5. 2.new Sprite xxxSlotSprit -> When no Item is on that slot yet
-5. 3.add new ItemType to MakeGearSlots()
-5. 4.add new ItemType to ClearInventorySlots()
-5. 5.add new ItemType to SetupDescriptionAndButton
+* new InventorySlot xxxSlot
+* new Sprite xxxSlotSprit -> When no Item is on that slot yet
+* add new ItemType to MakeGearSlots()
+* add new ItemType to ClearInventorySlots()
+* add new ItemType to SetupDescriptionAndButton
 
 6. in GameSaveManager.cs
-6. 1. resetInventory() set ItemType to null
+* resetInventory() set ItemType to null
 
 7. Give InventoryPanel new Slot (in Unity)
-7. 1. EmtpyItemSprite
-7. 2. ItemSlot
+* EmtpyItemSprite
+* ItemSlot
 
 8. Override InventoryCanvas to all scenes
 

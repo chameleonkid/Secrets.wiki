@@ -3,29 +3,29 @@
 1. New Script for Scripable Object (like InventoryArmor)
 
 2. In PlayerInventory.cs
-        create public InventroryXXX currentXXX field
-	add new case to public void equip
-	add itemType to calcDefense()/calcCritChance()/CalcSpellDmg()
+2. 1.           create public InventroryXXX currentXXX field
+2. 2.           add new case to public void equip
+2. 3.    	add itemType to calcDefense()/calcCritChance()/CalcSpellDmg()
 
 3. Create new Scriptable Object InventoryXXX
 
 4. New InventorySlot (duplicate one in InventoryCanvas->InventoryPanel)
-        bring to right position
-        set new InventoryImage
+4. 1.         bring to right position
+4. 2.         set new InventoryImage
 
 5. In InventoryManager.cs
-	new InventorySlot xxxSlot
-        new Sprite xxxSlotSprit -> When no Item is on that slot yet
-	add new ItemType to MakeGearSlots()
-        add new ItemType to ClearInventorySlots()
-	add new ItemType to SetupDescriptionAndButton
+5. 1. 	new InventorySlot xxxSlot
+5. 2.         new Sprite xxxSlotSprit -> When no Item is on that slot yet
+5. 3. 	add new ItemType to MakeGearSlots()
+5. 4.         add new ItemType to ClearInventorySlots()
+5. 5. 	add new ItemType to SetupDescriptionAndButton
 
 6. in GameSaveManager.cs
-	resetInventory() set ItemType to null
+6. 1. 	resetInventory() set ItemType to null
 
 7. Give InventoryPanel new Slot (in Unity)
-	EmtpyItemSprite
-	ItemSlot
+7. 1. 	EmtpyItemSprite
+7. 2. 	ItemSlot
 
 8. Override InventoryCanvas to all scenes
 

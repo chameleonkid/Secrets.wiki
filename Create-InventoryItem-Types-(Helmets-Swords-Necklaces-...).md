@@ -8,6 +8,8 @@
 * add itemType to calcDefense()/calcCritChance()/CalcSpellDmg()
 
 3. Create new Scriptable Object InventoryXXX
+* Add OnClickEvent SwapITEM to the Scriptable Object
+* Drag the Scriptable Object into the OnClick
 
 4. New InventorySlot (duplicate one in InventoryCanvas->InventoryPanel)
 * bring to right position
@@ -29,8 +31,7 @@
 
 8. Override InventoryCanvas to all scenes
 
-9. Add OnClickEvent SwapITEM to the Scriptable Object
-        Drag the Scriptable Object into the OnClick
+
 
 Optional:
 Create Chest with new item + bool-Safe-value(Scriptable Object)

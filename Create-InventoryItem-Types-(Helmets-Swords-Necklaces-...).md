@@ -20,7 +20,7 @@
 * new Sprite xxxSlotSprit -> When no Item is on that slot yet
 * add new ItemType to MakeGearSlots()
 * add new ItemType to ClearInventorySlots()
-* add new ItemType to SetupDescriptionAndButton
+
 
 6. in GameSaveManager.cs
 * resetInventory() set ItemType to null

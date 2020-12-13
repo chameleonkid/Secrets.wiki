@@ -22,7 +22,7 @@
 * add new ItemType to ClearInventorySlots()
 
 
-6. in GameSaveManager.cs
+6. in ScriptableObjectPersistence.cs
 * resetInventory() set ItemType to null
 
 7. Give InventoryPanel new Slot (in Unity)

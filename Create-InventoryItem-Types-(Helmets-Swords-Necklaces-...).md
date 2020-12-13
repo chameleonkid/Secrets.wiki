@@ -2,7 +2,7 @@
 
 1. New Script for Scripable Object (like InventoryArmor)
 
-2. In PlayerInventory.cs
+2. In Inventory.cs
 * create public InventroryXXX currentXXX field
 * add new case to public void equip
 * add itemType to calcDefense()/calcCritChance()/CalcSpellDmg()

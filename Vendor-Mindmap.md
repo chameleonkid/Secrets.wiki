@@ -4,16 +4,15 @@
 
 1. -> If in Range and "Interactionbutton" is clicked - DONE
 	* DONE -> Set Pause (Timescale 0)
-	* OPEN-> NEW Playerinventory
+	* OPEN -> NEW Playerinventory
 		* OPEN-> Create Slots + Items
-	->Open VendorInventory							DONE
-		-Create Slots + Items (No CurrentItems/Itemsslots needed)	DONE
-		-Create Discription in Windows					OpenIssue -> NullRef I dont know how to set the Manager...
-	->OnClick && Item in Vendorinventory && Numbercounts > 0		DONE
-		->Add item to playerinventory					DONE
-		->decreaseAmount in VendorInventory				DONE?
-		->Reduce Coins in playerInventory				Done
-		->Refresh both Inventorys					Vendor DONE / Player OPEN				
+	* DONE -> VendorInventory
+	        * DONE -> Create Slots + Items (No CurrentItems/Itemsslots needed)
+	        * OpenIssue -> Create Discription in Window (NullRef I dont know how to set the Manager...)
+		* DONE -> Add item to playerinventory
+		* DONE? -> decreaseAmount in VendorInventory   ----> See Thoughts...
+		* DONE -> Reduce Coins in playerInventor
+		* PARTLY- DONE -> Refresh both Inventorys(Vendor DONE / Player OPEN)
 
 
 THOUGHT: Items might be a problem... Since when i buy them from the Vendor i need to decrease the number held to make them 0 which makes them 0 in the playerinventory as well...

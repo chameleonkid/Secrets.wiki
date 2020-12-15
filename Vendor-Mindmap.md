@@ -2,8 +2,8 @@
 # Vendor:
 ## Option 1: BUY -> SwapItemToPlayer() in InventorySlot
 
--> If in Range and "Interactionbutton" is clicked				DONE
-	->Set Pause (Timescale 0)						DONE
+1. -> If in Range and "Interactionbutton" is clicked - DONE
+	* ->Set Pause (Timescale 0) - DONE
 	->Open NEW Playerinventory						OPEN
 		-Create Slots + Items						OPEN
 	->Open VendorInventory							DONE

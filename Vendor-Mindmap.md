@@ -3,9 +3,9 @@
 ## Option 1: BUY -> SwapItemToPlayer() in InventorySlot
 
 1. -> If in Range and "Interactionbutton" is clicked - DONE
-	* ->Set Pause (Timescale 0) - DONE
-	->Open NEW Playerinventory						OPEN
-		-Create Slots + Items						OPEN
+	* DONE -> Set Pause (Timescale 0)
+	* OPEN-> NEW Playerinventory
+		* OPEN-> Create Slots + Items
 	->Open VendorInventory							DONE
 		-Create Slots + Items (No CurrentItems/Itemsslots needed)	DONE
 		-Create Discription in Windows					OpenIssue -> NullRef I dont know how to set the Manager...

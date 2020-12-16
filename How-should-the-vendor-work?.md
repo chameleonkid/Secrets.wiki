@@ -6,8 +6,8 @@ depending on in which inventory the selected slot is it has to to something diff
 ## In PlayerInv:
 * When an item is select the description + sellprice should be displayed
 * Sell Item TO Vendor
-* 	Either reduce Numbeberheld by 1 or drop the whole item if its unique in the playerInventory
-* 	Add the itemcount in the VendorInventory or just add the unique Item
+     * Either reduce Numbeberheld by 1 or drop the whole item if its unique in the playerInventory
+     * Add the itemcount in the VendorInventory or just add the unique Item
 * Refresh both Inventorys
 * Add Coins of "itemSellPrice" to Inventory
 * Refresh UI Coins

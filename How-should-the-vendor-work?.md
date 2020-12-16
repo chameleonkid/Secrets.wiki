@@ -14,11 +14,11 @@ depending on in which inventory the selected slot is it has to to something diff
 * You cant buy Items if the playerInventory is Full
 
 ## In VendorInv:
-* 	-When an item is select the description + buyprice should be displayed
-* 	-VendorInventory needs to a lot larger, since it should be cappable to hold "all items"
-* 	-Buy Item FROM Vendor
-* 		-Either reduce Numbeberheld by 1 or drop the whole item if its unique in the vendorInventory
-* 		-Add the itemcount in the playerInventory or just add the unique Item
-* 		-Refresh both Inventorys
-* 		-Reduce Coins in playerInventory by "itemBuyPrice"
-* 		-Refresh UI Coins
+* When an item is select the description + buyprice should be displayed
+* VendorInventory needs to a lot larger, since it should be cappable to hold "all items"
+* Buy Item FROM Vendor
+     * Either reduce Numbeberheld by 1 or drop the whole item if its unique in the vendorInventory
+     * Add the itemcount in the playerInventory or just add the unique Item
+* Refresh both Inventorys
+* Reduce Coins in playerInventory by "itemBuyPrice"
+* Refresh UI Coins

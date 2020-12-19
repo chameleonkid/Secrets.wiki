@@ -3,6 +3,11 @@
 When "Interact" with an Vendor you should be able to see both inventorys. (The Vendor right / The player left).
 depending on in which inventory the selected slot is it has to to something different.
 
+Maybe there might be a base class which contains the basics, since a stash would also be a nice idea and it could have almost the same logic,
+except it wouldnt need money to take something out and you wouldnt get money if you put something in.
+
+The vendor concept could work just like the dialogue and got a trigger, which could be attached to any NPC.
+
 ## In PlayerInv:
 * When an item is select the description + sellprice should be displayed
 * Sell Item TO Vendor

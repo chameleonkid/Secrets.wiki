@@ -14,7 +14,7 @@
 * bring to right position
 * set new InventoryImage
 
-5. In InventoryManager.cs
+5. In InventoryDisplay.cs
 * new InventorySlot xxxSlot
 * new Sprite xxxSlotSprit -> When no Item is on that slot yet
 * add new ItemType to MakeGearSlots()

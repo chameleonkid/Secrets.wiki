@@ -24,7 +24,8 @@
 6. in ScriptableObjectPersistence.cs
 * resetInventory() set ItemType to null
 
-7. Give InventoryPanel new Slot (in Unity)
+7. In InventoryDisplay (Inspector)
+* Add New Slot
 * ItemSprite -> Select the prefered SlotSprite
 * ItemSlot -> Drag the new created slot into it
 
@@ -34,7 +35,11 @@
 
 * Incase of SpellDMG to SpellDamageValueTextManager.cs
 
+10. Override Canvases
 
+11. Refresh ES3 instance
+
+12. Refresh GameSaveManager
 
 Optional:
 Create Chest with new item + bool-Safe-value(Scriptable Object)

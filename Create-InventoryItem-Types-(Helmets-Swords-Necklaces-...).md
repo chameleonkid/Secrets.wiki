@@ -8,6 +8,7 @@
 * add itemType to calcDefense()/calcCritChance()/CalcSpellDmg()
 
 3. Create new Scriptable Object InventoryXXX
+* Add an free ID in the right range (See it und Item System -> Open Item Editor)
 * Add OnClickEvent SwapITEM to the Scriptable Object
 * Drag the Scriptable Object into the OnClick
 
